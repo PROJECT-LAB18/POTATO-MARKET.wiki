@@ -4,16 +4,20 @@
 <details>
   <summary>🗓️ 데일리 스크럼</summary>
   <div markdown="1">
-    - [23/03/13/월]()
-    - [23/03/14/화]()
+
+- [23/03/13/월](https://github.com/PROJECT-LAB18/POTATO-MARKET/wiki/%5B%EC%8A%A4%ED%81%AC%EB%9F%BC%5D-23-03-13-%EC%9B%94)
+- [23/03/14/화]()
+
   </div>
 </details>
 <details>
   <summary>📒 위클리 스프린트</summary>
   <div markdown="1">
-    - [스프린트1]()
-    - [스프린트2]()
-</div>
+
+- [스프린트1]()
+- [스프린트2]()
+
+  </div>
 </details>
 
 ## 공통 규칙
