@@ -1,0 +1,20 @@
+## [🥔 어서오세요 감자마켓 🥔](https://github.com/PROJECT-LAB18/POTATO-MARKET/wiki)
+
+## 회의록
+<details>
+  <summary>🗓️ 데일리 스크럼</summary>
+  <div markdown="1">
+    - [23/03/13/월]()
+    - [23/03/14/화]()
+  </div>
+</details>
+<details>
+  <summary>📒 위클리 스프린트</summary>
+  <div markdown="1">
+    - [스프린트1]()
+    - [스프린트2]()
+</div>
+</details>
+
+## 공통 규칙
+- [💭 커밋 컨벤션](https://github.com/PROJECT-LAB18/POTATO-MARKET/wiki/%F0%9F%92%AD-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
