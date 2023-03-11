@@ -22,3 +22,4 @@
 
 ## 공통 규칙
 - [💭 커밋 컨벤션](https://github.com/PROJECT-LAB18/POTATO-MARKET/wiki/%F0%9F%92%AD-%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [⌨️ 코딩 컨벤션](https://github.com/PROJECT-LAB18/POTATO-MARKET/wiki/%E2%8C%A8%EF%B8%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98) 
